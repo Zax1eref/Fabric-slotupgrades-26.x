@@ -1,0 +1,21 @@
+{
+  "slot-upgrades.already": "You already have this upgrade",
+  "slot-upgrades.crafting": "Your inventory now has a 3x3 crafting grid",
+  "slot-upgrades.added": "%s added above your inventory",
+  "slot-upgrades.search": "Search",
+  "slot-upgrades.sort": "Sort",
+  "slot-upgrades.row": "Your inventory now has %s rows, scroll over it to see them all",
+  "item.slot-upgrades.crafting_slot_upgrade": "Crafting Slot Upgrade",
+  "item.slot-upgrades.furnace_slot_upgrade": "Furnace Slot Upgrade",
+  "item.slot-upgrades.blast_furnace_slot_upgrade": "Blast Furnace Slot Upgrade",
+  "item.slot-upgrades.smoker_slot_upgrade": "Smoker Slot Upgrade",
+  "item.slot-upgrades.smithing_slot_upgrade": "Smithing Slot Upgrade",
+  "item.slot-upgrades.anvil_slot_upgrade": "Anvil Slot Upgrade",
+  "item.slot-upgrades.grindstone_slot_upgrade": "Grindstone Slot Upgrade",
+  "item.slot-upgrades.stonecutter_slot_upgrade": "Stonecutter Slot Upgrade",
+  "item.slot-upgrades.loom_slot_upgrade": "Loom Slot Upgrade",
+  "item.slot-upgrades.cartography_slot_upgrade": "Cartography Slot Upgrade",
+  "item.slot-upgrades.enchanting_slot_upgrade": "Enchanting Slot Upgrade",
+  "item.slot-upgrades.brewing_slot_upgrade": "Brewing Slot Upgrade",
+  "item.slot-upgrades.inventory_upgrade": "Inventory Upgrade"
+}

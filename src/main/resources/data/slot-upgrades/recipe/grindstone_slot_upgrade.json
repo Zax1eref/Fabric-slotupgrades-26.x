@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " I ",
+    "ISI",
+    " C "
+  ],
+  "key": {
+    "C": "minecraft:crafting_table",
+    "I": "minecraft:iron_ingot",
+    "S": "minecraft:grindstone"
+  },
+  "result": {
+    "id": "slot-upgrades:grindstone_slot_upgrade"
+  }
+}

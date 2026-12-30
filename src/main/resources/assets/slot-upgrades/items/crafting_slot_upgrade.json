@@ -1,0 +1,28 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": "gui",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "slot-upgrades:item/plate"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "slot-upgrades:item/crafting_slot_upgrade"
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "slot-upgrades:item/plate"
+    }
+  }
+}

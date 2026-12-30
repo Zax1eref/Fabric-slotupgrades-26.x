@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "slot-upgrades",
+  "version": "${version}",
+  "name": "Slot Upgrades",
+  "description": "Craft an upgrade, right-click it, and your inventory gets a 3x3 crafting grid, a furnace, an anvil and more.",
+  "authors": ["Zax1eref"],
+  "license": "CC0-1.0",
+  "icon": "assets/slot-upgrades/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.anas.slotupgrades.SlotUpgrades"],
+    "client": ["net.anas.slotupgrades.SlotUpgradesClient"],
+    "jei_mod_plugin": ["net.anas.slotupgrades.SlotUpgradesJei"]
+  },
+  "mixins": ["slot-upgrades.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

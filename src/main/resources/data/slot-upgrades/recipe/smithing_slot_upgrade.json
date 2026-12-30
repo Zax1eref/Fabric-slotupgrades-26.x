@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " I ",
+    "ISI",
+    " C "
+  ],
+  "key": {
+    "C": "minecraft:crafting_table",
+    "I": "minecraft:iron_ingot",
+    "S": "minecraft:smithing_table"
+  },
+  "result": {
+    "id": "slot-upgrades:smithing_slot_upgrade"
+  }
+}
