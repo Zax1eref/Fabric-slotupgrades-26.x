@@ -11,7 +11,7 @@ ID = 'slot-upgrades'
 STATIONS = {
     'crafting': 'crafting_table', 'furnace': 'furnace', 'blast_furnace': 'blast_furnace', 'smoker': 'smoker', 'smithing': 'smithing_table',
     'anvil': 'anvil', 'grindstone': 'grindstone', 'stonecutter': 'stonecutter', 'loom': 'loom', 'cartography': 'cartography_table',
-    'enchanting': 'enchanting_table', 'brewing': 'brewing_stand', 'inventory': 'chest'}
+    'enchanting': 'enchanting_table', 'brewing': 'brewing_stand', 'ender_chest': 'ender_chest', 'inventory': 'chest'}
 
 
 def write(path, data):
@@ -33,7 +33,7 @@ for name, block in STATIONS.items():
     item = name + ('_upgrade' if name == 'inventory' else '_slot_upgrade')
     lang[f'item.{ID}.{item}'] = ' '.join(w.capitalize() for w in item.split('_'))
     flat = name == 'brewing'
-    chest = name == 'inventory'
+    chest = block.endswith('chest')
     # the block of the game itself, small, in front of the plate
     write(f'assets/{ID}/models/item/{item}.json', {
         'parent': f'minecraft:{"item" if flat or chest else "block"}/{block}',
@@ -42,7 +42,7 @@ for name, block in STATIONS.items():
     small = {'type': 'minecraft:model', 'model': f'{ID}:item/{item}'}
     if chest:
         # the game draws chests with code
-        small = {'type': 'minecraft:special', 'base': f'{ID}:item/{item}', 'model': {'type': 'minecraft:chest', 'texture': 'minecraft:normal'}}
+        small = {'type': 'minecraft:special', 'base': f'{ID}:item/{item}', 'model': {'type': 'minecraft:chest', 'texture': 'minecraft:' + ('normal' if block == 'chest' else 'ender')}}
     write(f'assets/{ID}/items/{item}.json', {'model': {
         'type': 'minecraft:select', 'property': 'minecraft:display_context',
         'cases': [{'when': 'gui', 'model': {'type': 'minecraft:composite', 'models': [plate, small]}}],

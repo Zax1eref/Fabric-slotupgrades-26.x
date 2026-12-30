@@ -9,6 +9,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.AnvilMenu;
 import net.minecraft.world.inventory.CartographyTableMenu;
+import net.minecraft.world.inventory.ChestMenu;
 import net.minecraft.world.inventory.ContainerLevelAccess;
 import net.minecraft.world.inventory.EnchantmentMenu;
 import net.minecraft.world.inventory.GrindstoneMenu;
@@ -62,7 +63,8 @@ public enum Station implements StringRepresentable {
         public boolean stillValid(Player player) {
             return true;
         }
-    });
+    }),
+    ENDER_CHEST(Blocks.ENDER_CHEST, (id, inventory, access) -> ChestMenu.threeRows(id, inventory, inventory.player.getEnderChestInventory()), null);
 
     public static final Codec<Station> CODEC = StringRepresentable.fromEnum(Station::values);
 

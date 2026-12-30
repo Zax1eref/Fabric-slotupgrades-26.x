@@ -1,0 +1,32 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": "gui",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "slot-upgrades:item/plate"
+            },
+            {
+              "type": "minecraft:special",
+              "base": "slot-upgrades:item/ender_chest_slot_upgrade",
+              "model": {
+                "type": "minecraft:chest",
+                "texture": "minecraft:ender"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "slot-upgrades:item/plate"
+    }
+  }
+}

@@ -11,13 +11,14 @@ Craft an upgrade, right-click with it, and your inventory can do more. For Minec
 | --- | --- |
 | Crafting | crafting table in the middle, 4 iron ingots around it |
 | Inventory | chest in the middle, 3 iron ingots above and beside it, crafting table below |
-| Furnace, Blast Furnace, Smoker, Smithing, Anvil, Grindstone, Stonecutter, Loom, Cartography, Brewing | the block in the middle, 3 iron ingots above and beside it, crafting table below |
+| Furnace, Blast Furnace, Smoker, Smithing, Anvil, Grindstone, Stonecutter, Loom, Cartography, Brewing, Ender Chest | the block in the middle, 3 iron ingots above and beside it, crafting table below |
 | Enchanting | the same with 3 bookshelves instead of the iron |
 
 ## Good to know
 
 - Furnaces and the brewing stand go on working while their page is closed, as long as you are in the game.
 - Upgrades and everything in the furnaces stay with you when you die.
+- The ender chest page shows the same items as every ender chest in the world, so nothing in it is lost if you remove the mod.
 - The enchanting page counts as a table with all fifteen bookshelves. The anvil never breaks.
 - What you hold or have in the crafting grid goes back into the inventory when you switch the page.
 - The creative inventory has no crafting grid, so there are no icons in it.

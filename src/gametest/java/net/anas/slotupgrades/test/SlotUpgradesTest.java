@@ -123,7 +123,7 @@ public class SlotUpgradesTest {
                 SlotUpgrades.open(player, station);
                 equal(helper, player.getInventory().countItem(Items.DIRT), 7);
                 helper.assertTrue(player.containerMenu != player.inventoryMenu, Component.literal(station + " did not open"));
-                if (station != Station.FURNACE && station != Station.BLAST_FURNACE && station != Station.SMOKER && station != Station.BREWING) {
+                if (station != Station.FURNACE && station != Station.BLAST_FURNACE && station != Station.SMOKER && station != Station.BREWING && station != Station.ENDER_CHEST) {
                     player.containerMenu.getSlot(0).set(new ItemStack(Items.STONE, 3));
                 }
             }).thenIdle(3).thenExecute(() -> {
@@ -182,6 +182,23 @@ public class SlotUpgradesTest {
             equal(helper, look(reborn, Station.SMOKER, 2), new ItemStack(Items.COOKED_BEEF, 2).toString());
             done(helper, reborn);
         });
+    }
+
+    @GameTest
+    public void enderChestIsTheOneOfTheWorld(GameTestHelper helper) {
+        ServerPlayer player = player(helper);
+        SlotUpgrades.add(player, Station.ENDER_CHEST);
+        put(player, Station.ENDER_CHEST, new ItemStack(Items.DIAMOND, 3));
+        equal(helper, player.getEnderChestInventory().getItem(0).getCount(), 3);
+        // put in at a block, taken out in the inventory
+        player.getEnderChestInventory().setItem(26, new ItemStack(Items.EMERALD, 5));
+        SlotUpgrades.open(player, Station.ENDER_CHEST);
+        player.containerMenu.clicked(26, 0, ContainerInput.QUICK_MOVE, player);
+        player.doCloseContainer();
+        equal(helper, player.getInventory().countItem(Items.EMERALD), 5);
+        equal(helper, player.getEnderChestInventory().getItem(26).isEmpty(), true);
+        player.getEnderChestInventory().clearContent();
+        done(helper, player);
     }
 
     @GameTest
